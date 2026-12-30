@@ -1,0 +1,2 @@
+# Keep every requirement file exactly as it was saved.
+PR-*/** -text
