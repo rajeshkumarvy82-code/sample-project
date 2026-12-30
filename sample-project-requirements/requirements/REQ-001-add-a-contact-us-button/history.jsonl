@@ -4,3 +4,4 @@
 {"at":"2026-12-30T12:43:18Z","person":"Asha","action":"Approved requirement documents v1","status":"Approved"}
 {"at":"2026-12-30T12:44:22Z","person":"Rajesh","action":"Started planning","status":"Implementation Planning"}
 {"at":"2026-12-30T12:44:52Z","person":"Rajesh","action":"Uploaded plan v1","status":"Development in Progress"}
+{"at":"2026-12-30T12:47:57Z","person":"Rajesh","action":"Deployed the change to QA (code version 6b0a36e)","status":"QA Deployment"}
