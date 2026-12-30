@@ -1,0 +1,17 @@
+From: Asha (Sunrise Travels)
+To: Project team
+Date: 30 December 2026
+Subject: Contact us button on our website
+
+Hello,
+
+Visitors to our website tell us they cannot find a way to contact us.
+
+Please add a "Contact us" button to the home page. When someone clicks it, it should start an email to hello@example.com.
+
+Please keep the same colours as the rest of the page.
+
+Thank you,
+Asha
+
+(This is a made-up email for a demonstration.)
