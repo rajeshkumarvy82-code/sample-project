@@ -1,0 +1,11 @@
+{
+  "requirement" : "REQ-002",
+  "documentVersion" : 1,
+  "decision" : "Changes requested",
+  "decidedBy" : "Asha",
+  "decidedAt" : "2026-12-31T03:26:17Z",
+  "comment" : "Saturday is 09:30 to 13:00. Write Monday to Friday on one line.",
+  "sha256" : {
+    "artifacts/v1/requirement.md" : "cbb1fa1e88e6b0633528fcd09be97c8736ceee4a626f40a0fd6e1b83a625f91d"
+  }
+}
