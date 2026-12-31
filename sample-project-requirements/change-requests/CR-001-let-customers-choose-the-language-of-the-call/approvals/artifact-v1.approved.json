@@ -1,0 +1,11 @@
+{
+  "requirement" : "CR-001",
+  "documentVersion" : 1,
+  "decision" : "Approved",
+  "decidedBy" : "Asha",
+  "decidedAt" : "2026-12-31T11:24:42Z",
+  "comment" : null,
+  "sha256" : {
+    "artifacts/v1/requirement.md" : "c2274e2f57b334458859021186b15c68afc9c4cdcfa305c95746c6d7547a8c8a"
+  }
+}
