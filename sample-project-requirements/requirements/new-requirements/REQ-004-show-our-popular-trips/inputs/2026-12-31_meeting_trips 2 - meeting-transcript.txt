@@ -1,0 +1,48 @@
+MEETING TRANSCRIPT
+Sunrise Travels and project team, 31 December 2026
+People: Asha (client), Vikram (client), Ravi (project team)
+
+[00:00] Ravi: Hello! Is the cat still writing emails?
+[00:04] Asha: She is asleep on the printer now.
+[00:09] Vikram: The printer finally has a use.
+[00:15] Ravi: Let us talk about the trips. Your email says four: Jaipur, Kerala, the Himalayas and Goa.
+[00:24] Vikram: Not Goa. We stopped the Goa trip last month.
+[00:29] Asha: Right, I forgot. Then three trips. No Goa.
+[00:35] Ravi: What should we show for each trip?
+[00:39] Asha: The name, the number of days and one short sentence.
+[00:44] Ravi: Please tell me the texts.
+[00:48] Asha: First, "Weekend in Jaipur". Three days. "Forts, markets and local food."
+[00:58] Asha: Then "Kerala Backwaters". "Houseboats, beaches and tea gardens."
+[01:06] Ravi: How many days is Kerala?
+[01:09] Asha: Five or six. We are changing it now. I have to ask the office. I will tell you.
+[01:17] Asha: And the last one is "Himalayan Villages". Ten days. "Easy walks, mountain views and homestays."
+[01:27] Ravi: In this order?
+[01:30] Asha: Yes, the shortest trip first.
+[01:35] Ravi: And the heading above them?
+[01:38] Asha: "Popular trips".
+[01:42] Ravi: Where on the page?
+[01:45] Asha: At the end, below the "Call me back" form. Everything that is there now must stay.
+[01:54] Vikram: Some customers only have a few days. Can they choose short trips?
+[02:00] Asha: Good idea. A list with the label "Length of the trip". The choices are "All trips", "Up to 5 days" and "More than 5 days".
+[02:12] Ravi: And at the start?
+[02:14] Asha: "All trips", so they see everything first.
+[02:20] Vikram: Did you see the cricket last night?
+[02:23] Ravi: Only the last over. My heart is still beating.
+[02:30] Asha: Boys, the trips! If somebody likes a trip, they must be able to ask us about it.
+[02:37] Ravi: A button for each trip, then. What should it say?
+[02:41] Asha: "Ask about this trip".
+[02:45] Ravi: It can open their email app, like "Contact us", to the same address. The name of the trip can already be in the subject.
+[02:54] Asha: Perfect. For example "Question about Weekend in Jaipur".
+[03:01] Vikram: And the prices?
+[03:04] Asha: No prices now. They change too often.
+[03:09] Ravi: What about the big moving photo show from your email?
+[03:13] Asha: No, leave it out. No photos at all for now. We must sort them first.
+[03:20] Ravi: It must work on phones, and use the same blue as the rest of the page?
+[03:25] Asha: Yes, both.
+[03:28] Ravi: When do you need it?
+[03:31] Asha: Before 31 January 2027. In February people plan their summer holidays.
+[03:38] Ravi: Clear. Thank you both!
+[03:41] Vikram: Now lunch. Did anybody find a place?
+[03:44] Asha: No. We will eat at the station. Bye, Ravi!
+
+(This is a made-up transcript for a demonstration.)
