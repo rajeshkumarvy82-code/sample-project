@@ -61,3 +61,17 @@ footer {
 .button:focus {
   background: #163c53;
 }
+
+.hours {
+  margin: 24px 0;
+}
+
+.hours h3 {
+  margin: 0 0 8px;
+  font-size: 1.125rem;
+  color: #1d4e6b;
+}
+
+.hours p {
+  margin: 0;
+}
