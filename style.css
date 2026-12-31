@@ -110,3 +110,15 @@ footer {
   border: 0;
   cursor: pointer;
 }
+
+.call-back p {
+  margin: 8px 0 0;
+}
+
+.call-back p:empty {
+  display: none;
+}
+
+.call-back .problem {
+  font-weight: 600;
+}
