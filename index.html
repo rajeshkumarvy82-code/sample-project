@@ -29,6 +29,7 @@
         <input id="name" name="name" autocomplete="name" maxlength="100" required>
         <label for="phone">Phone number</label>
         <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="20" required>
+        <p id="phone-problem" class="problem" role="alert"></p>
         <label for="time">Best time to call</label>
         <select id="time" name="time" required>
           <option value="">Choose a time</option>
@@ -36,6 +37,7 @@
           <option>Afternoon</option>
         </select>
         <button class="button" type="submit">Call me back</button>
+        <p id="thank-you" role="status"></p>
       </form>
     </section>
   </main>
