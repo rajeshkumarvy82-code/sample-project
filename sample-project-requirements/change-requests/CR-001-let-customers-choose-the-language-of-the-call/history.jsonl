@@ -6,3 +6,5 @@
 {"at":"2026-12-31T11:27:19Z","person":"Rajesh","action":"Uploaded plan v1","status":"Development in Progress"}
 {"at":"2026-12-31T11:29:11Z","person":"Rajesh","action":"Added pull request #3: Let customers choose the language of the call","status":"Development in Progress"}
 {"at":"2026-12-31T11:30:26Z","person":"Rajesh","action":"Marked pull request #3 as merged","status":"Development in Progress"}
+{"at":"2026-12-31T11:32:03Z","person":"Rajesh","action":"Deployed the change to QA (code version a1ed565)","status":"QA Deployment"}
+{"at":"2026-12-31T11:32:03Z","person":"Rajesh","action":"Sent the change for client review","status":"Awaiting Client Review"}
