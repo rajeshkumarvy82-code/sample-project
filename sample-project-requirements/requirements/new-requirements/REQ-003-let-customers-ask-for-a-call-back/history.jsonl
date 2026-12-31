@@ -11,3 +11,5 @@
 {"at":"2026-12-31T10:31:33Z","person":"Rajesh","action":"Marked pull request #1 as merged","status":"Development in Progress"}
 {"at":"2026-12-31T10:35:35Z","person":"Rajesh","action":"Added pull request #2: Check the phone number and say thank you","status":"Development in Progress"}
 {"at":"2026-12-31T10:37:38Z","person":"Rajesh","action":"Marked pull request #2 as merged","status":"Development in Progress"}
+{"at":"2026-12-31T10:42:26Z","person":"Rajesh","action":"Deployed the change to QA (code version 344ca13)","status":"QA Deployment"}
+{"at":"2026-12-31T10:42:26Z","person":"Rajesh","action":"Sent the change for client review","status":"Awaiting Client Review"}
