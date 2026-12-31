@@ -23,11 +23,26 @@
         <p>Sunday: closed</p>
       </div>
       <a class="button" href="mailto:hello@example.com">Contact us</a>
+      <form id="call-back" class="call-back">
+        <h3>Call me back</h3>
+        <label for="name">Name</label>
+        <input id="name" name="name" autocomplete="name" maxlength="100" required>
+        <label for="phone">Phone number</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="20" required>
+        <label for="time">Best time to call</label>
+        <select id="time" name="time" required>
+          <option value="">Choose a time</option>
+          <option>Morning</option>
+          <option>Afternoon</option>
+        </select>
+        <button class="button" type="submit">Call me back</button>
+      </form>
     </section>
   </main>
 
   <footer>
     <p>Sunrise Travels is a made-up company, used for demonstration only.</p>
   </footer>
+  <script src="script.js"></script>
 </body>
 </html>
