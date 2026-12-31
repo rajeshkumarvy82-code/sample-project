@@ -1,0 +1,11 @@
+{
+  "requirement" : "REQ-003",
+  "documentVersion" : 2,
+  "decision" : "Approved",
+  "decidedBy" : "Asha",
+  "decidedAt" : "2026-12-31T10:10:38Z",
+  "comment" : null,
+  "sha256" : {
+    "artifacts/v2/requirement.md" : "27711507003574fcd59e4f60e3c0c3ba679ceddd831f8fd3cbdc941c4833dc8a"
+  }
+}
