@@ -1,0 +1,11 @@
+{
+  "requirement" : "REQ-003",
+  "documentVersion" : 1,
+  "decision" : "Changes requested",
+  "decidedBy" : "Asha",
+  "decidedAt" : "2026-12-31T10:09:26Z",
+  "comment" : "No evening calls, because we close at 18:00. Customers can choose only Morning or Afternoon.",
+  "sha256" : {
+    "artifacts/v1/requirement.md" : "d27f2d990542a63067b1745bbdd127fc6d9cbcb67d70af86db1af1e679900d77"
+  }
+}
