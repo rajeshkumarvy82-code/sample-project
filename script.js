@@ -28,6 +28,7 @@ function openEmail() {
     `Name: ${form.elements.name.value}`,
     `Phone number: ${form.elements.phone.value}`,
     `Best time to call: ${form.elements.time.value}`,
+    `Language of the call: ${form.elements.language.value}`,
   ];
   const subject = encodeURIComponent('Please call me back');
   const body = encodeURIComponent(lines.join('\r\n'));
