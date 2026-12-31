@@ -1,0 +1,11 @@
+{
+  "requirement" : "REQ-004",
+  "documentVersion" : 1,
+  "decision" : "Changes requested",
+  "decidedBy" : "Asha",
+  "decidedAt" : "2026-12-31T13:39:14Z",
+  "comment" : "The Kerala Backwaters trip is 5 days. The rest is right.",
+  "sha256" : {
+    "artifacts/v1/requirement.md" : "09f67ee095098da03efdf90b939a3a3ae46a4cc5d8bda22dbc3e4fb5567b2e47"
+  }
+}
