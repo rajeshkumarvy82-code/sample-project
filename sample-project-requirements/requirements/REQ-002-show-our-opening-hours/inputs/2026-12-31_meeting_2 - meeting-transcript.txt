@@ -1,0 +1,35 @@
+MEETING TRANSCRIPT
+Sunrise Travels and project team, 2 January 2027
+People: Asha (client), Vikram (client), Ravi (project team)
+
+[00:00] Ravi: Good morning. Can everyone hear me?
+[00:06] Vikram: Yes. Sorry, there is a lot of traffic noise here.
+[00:15] Asha: Morning! Did you get my photos from Goa?
+[00:19] Ravi: I did, very nice. Is your son feeling better now?
+[00:24] Asha: Much better, thank you. It was only a fever.
+[00:41] Ravi: Good. So, the opening hours. Your email says Monday to Friday, 9 to 6.
+[00:50] Asha: Yes, but we changed it. From January we open at 9:30, not 9:00. We still close at 18:00.
+[01:02] Vikram: And Saturday. We are open on Saturday too.
+[01:06] Asha: Right, Saturday. Half day.
+[01:09] Ravi: Until when on Saturday?
+[01:12] Vikram: One o'clock, I think. Or two? Asha, what did we say?
+[01:18] Asha: I have to check with the office. I will tell you.
+[01:25] Ravi: Okay. Where should the hours be on the page?
+[01:31] Asha: Below the "About us" text. People read that first.
+[01:37] Vikram: Can it have a small heading? "Opening hours".
+[01:41] Asha: Yes, "Opening hours", exactly like that.
+[01:50] Vikram: By the way, did you watch the cricket last night?
+[01:54] Ravi: Only the end. What a finish!
+[02:20] Asha: Boys, please. Sunday we are closed. It should say "Sunday: closed", otherwise people will come.
+[02:31] Ravi: Clear. And the chat robot from your email?
+[02:35] Asha: No, forget it. Too expensive for us now. Maybe next year.
+[02:42] Vikram: Could the page show "open now" in green? My bank's website does that.
+[02:49] Asha: Nice, but not needed. Just the hours, please.
+[02:55] Ravi: Good. Should it work on phones?
+[02:58] Asha: Of course. Most of our customers use a phone.
+[03:05] Ravi: When do you need it?
+[03:08] Asha: Before 15 January. That is when our new brochure comes out.
+[03:14] Vikram: My train is here, I have to go. Bye!
+[03:17] Asha: Thank you, Ravi. Bye.
+
+(This is a made-up transcript for a demonstration.)
